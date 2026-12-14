@@ -8,5 +8,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Level1_TrainingSector.unity
     guid: 3fd753f2774f4754daa544794fc4f171
+  - enabled: 1
+    path: Assets/Scenes/Level2.unity
+    guid: 515c13ca8bd2e2a4e85b7ba0de23feba
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
